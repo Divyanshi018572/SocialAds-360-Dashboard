@@ -1,237 +1,199 @@
-# Social-Campaign-BI-Dashboard
+# 📊 SocialAds 360 Dashboard — Meta Ad Performance Analysis
 
-> A comprehensive Business Intelligence dashboard analyzing **400,000+ Meta ad events** across **50 campaigns** on Facebook and Instagram using Power BI, Excel, and DAX.
+![Power BI](https://img.shields.io/badge/Power%20BI-DAX-F2C811?style=flat&logo=powerbi)
+![Excel](https://img.shields.io/badge/Microsoft-Excel-217346?style=flat&logo=microsoftexcel)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python)
+![Stage](https://img.shields.io/badge/Stage-Complete-brightgreen)
 
-**Author:** Divyanshi Singh &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/divyanshi018572) &nbsp;|&nbsp; [GitHub](https://github.com/Divyanshi018572)
+> **Business Intelligence dashboard analyzing 400K+ Meta ad events using Power BI, Excel & DAX.**
 
----
-
-## Live Dashboard Demo
-
-> Click below to watch the live Power BI dashboard walkthrough
-
-[![Watch Demo](https://img.shields.io/badge/Watch%20Demo-Loom-blue?style=for-the-badge)](https://www.loom.com/share/68163786dd7d4bc49581754e5a161e9b)
+🌐 **Dataset:** [Social Media Advertisement Performance — Kaggle](https://www.kaggle.com/datasets/alperenmyung/social-media-advertisement-performance) &nbsp;|&nbsp; 👩‍💻 **Author:** [Divyanshi — LinkedIn](https://www.linkedin.com/in/divyanshi018572)
 
 ---
 
-## Table of Contents
+## 🖼️ Dashboard Preview
 
-- [Overview](#overview)
-- [Key Metrics](#key-metrics)
-- [Key Analysis](#key-analysis)
-- [Features](#features)
-- [Skills](#skills)
-- [Dashboard Preview](#dashboard-preview)
-- [Folder Structure](#folder-structure)
-- [Dataset](#dataset)
-- [How to Open](#how-to-open)
-- [Business Insights](#business-insights)
-- [Connect](#connect)
+### 📘 Facebook Ad Analysis
+![Facebook Ad Analysis](power%20bi%20Dashboard/facebook%20ad%20analysis.png)
 
----
+### 📸 Instagram Ad Analysis
+![Instagram Ad Analysis](power%20bi%20Dashboard/instagram%20ad%20analysis.png)
 
-## Overview
+### 📊 Univariate Analysis
+![Univariate Analysis](PLOTS/univariate_analysis.png)
 
-This project delivers an end-to-end Business Intelligence solution for Meta advertising performance. It covers data cleaning, transformation, DAX measure development, and interactive dashboard design in Power BI and Excel.
-
-| Property | Details |
-|---|---|
-| Platform | Facebook & Instagram |
-| Total Events | 400,000+ |
-| Campaigns | 50 |
-| Total Ads | 200 |
-| Users | 9,841 |
-| Tools | Power BI, Excel, DAX, Power Query, VBA |
+### 🗓️ Event Count: Day of Week × Time of Day
+![Day of Week Events](PLOTS/day_of_week_events.png)
 
 ---
 
-## Key Metrics
+## 📋 Table of Contents
 
-| Metric | Facebook | Instagram | Overall |
-|---|---|---|---|
-| Impressions | 339,812 | 123,840 | 463,652 |
-| Clicks | 25,200 | 14,879 | 40,079 |
-| Purchases | 1,204 | 827 | 2,031 |
-| CTR % | 11.75% | 11.86% | 11.80% |
-| CVR % | 5.03% | 5.56% | 5.07% |
-| Engagement Rate | 5.21% | 5.45% | 5.31% |
-| ROAS | 2.87x | 3.14x | 2.96x |
-| CPA | $42.30 | $37.80 | $40.57 |
-| Total Budget | - | - | $4.2M+ |
+- [What This Does](#-what-this-does)
+- [Real Numbers](#-real-numbers)
+- [Dataset](#-dataset)
+- [Key Metrics Explained](#-key-metrics-explained)
+- [Tech Stack](#-tech-stack)
+- [Folder Structure](#-folder-structure)
+- [Project Status](#-project-status)
+- [Author](#-author)
 
 ---
 
-## Key Analysis
+## 💡 What This Does
 
-> [View Full Business Insights](BUSINESS_INSIGHTS.md)
+End-to-end Business Intelligence pipeline on real Meta (Facebook + Instagram) ad campaign performance data covering **400K+ ad events**.
 
-- Instagram ROAS of 3.14x beats Facebook at 2.87x
-- Stories format delivers best CVR at 5.34%
-- Evening slot generates highest CTR at 12.10%
-- 25-34 age group is most responsive demographic
-- Top 5 campaigns drive 40% of total purchases
-- Overall CPA of $40.57 within $50 target
+1. **Problem** — No unified view of Meta ad performance across platforms — no way to compare CTR, ROAS, or ROI across Facebook and Instagram in one place
+2. **Solution** — Full analytics pipeline from raw ad event data → EDA → audience segmentation → cross-platform Power BI dashboard
+3. **For** — Data Analyst / BI Analyst / Marketing Analyst hiring managers looking for real ad analytics proof
 
 ---
 
-## Features
+## 📈 Real Numbers
 
-- Interactive Power BI dashboard with slicers, drill-through and dynamic measures
-- Excel dashboard with VBA macros and pivot tables
-- 35+ custom DAX measures for KPI tracking
-- Dynamic measure parameter — switch between Impressions, Clicks, Purchases in one click
-- Calendar heat map for monthly trend detection
-- Campaign performance leaderboard
-- Audience demographic analysis by gender, age and country
-- Hourly and weekly trend analysis
-
----
-
-## Skills
-
-| Category | Tools & Technologies |
-|---|---|
-| Business Intelligence | Power BI Desktop |
-| Spreadsheet Analysis | Microsoft Excel |
-| DAX Formulas | 35+ Custom Measures |
-| Data Transformation | Power Query (M Language) |
-| Automation | VBA Macros |
-| Data Visualization | Power BI Charts, Pivot Charts |
-| Version Control | Git, GitHub |
+| Metric | Value |
+|--------|-------|
+| Total Ad Events Analyzed | 400K+ |
+| Platforms Covered | Facebook, Instagram |
+| Key KPIs Tracked | CTR, CPC, CPM, ROAS, ROI, Conversions, Engagement Rate |
+| Analysis Types | EDA, Audience Segmentation, A/B Testing, Attribution |
+| ML Applied | KMeans Audience Clustering |
+| Dashboard | Power BI with DAX measures |
+| Excel Analysis | Pivot Tables + VBA Automation |
+| Total Budget Tracked | $2.54M |
 
 ---
 
-## Dashboard Preview
+## 🗃️ Dataset
 
-### Facebook Dashboard
-![Facebook Dashboard](assets/screenshots/facebook%20ad%20analysis.png)
-
-### Instagram Dashboard
-![Instagram Dashboard](assets/screenshots/instagram%20ad%20analysis.png)
-
-### Campaign Level Analysis
-![Campaign Analysis](assets/screenshots/campaign_level_analysis.png)
-
-### Demographic Analysis
-![Demographics](assets/screenshots/demographic_analysis.png)
-
-### Weekly Trend
-![Weekly Trend](assets/screenshots/weekly_trend.png)
-
-### Summary View
-![Summary](assets/screenshots/summary.png)
-
-### Pivot Charts
-![Pivot Charts](assets/screenshots/pivot_charts_!%20(1).png)
-
-### VBA Coding
-![VBA](assets/screenshots/VBA_coding_pivot.png)
-
-### Excel Dashboard — Main View
-![Excel Main](assets/screenshots/excel_dashboard_main.png)
-
-### Excel Dashboard — Pivot Analysis
-![Excel Pivots](assets/screenshots/excel_dashboard_pivots.png)
-
-### Excel Dashboard — Filter View
-![Excel Filters](assets/screenshots/excel_dashboard_filters.png)
+| Field | Detail |
+|-------|--------|
+| Source | [Social Media Advertisement Performance — Kaggle](https://www.kaggle.com/datasets/alperenmyung/social-media-advertisement-performance) |
+| Platforms | Facebook, Instagram |
+| Features | Ad Type, Platform, Spend, Impressions, Clicks, Conversions, CTR, CPC, CPM, ROAS, ROI |
+| Use Case | Cross-platform attribution, budget optimization, audience targeting |
 
 ---
 
-## Folder Structure
+
+## 📐 Key Metrics Explained
+
+| Metric | Formula | What It Tells You |
+|--------|---------|-------------------|
+| CTR | Clicks / Impressions × 100 | Ad relevance and engagement |
+| CPC | Spend / Clicks | Cost efficiency per click |
+| CPM | Spend / Impressions × 1000 | Cost to reach 1,000 people |
+| ROAS | Revenue / Ad Spend | Revenue generated per $1 spent |
+| ROI | (Revenue - Spend) / Spend × 100 | Profit percentage on ad spend |
+| Conversion Rate | Conversions / Clicks × 100 | Quality of traffic driven |
+| Engagement Rate | Engagements / Impressions × 100 | Audience interaction level |
+
+---
+
+## 🛠️ Tech Stack
+
+| Tool | Purpose |
+|------|---------|
+| Python 3.11 | Core language |
+| Pandas + NumPy | Data cleaning and manipulation |
+| Matplotlib + Seaborn | Static EDA charts |
+| Scikit-learn | KMeans audience segmentation |
+| Power BI (DAX) | Cross-platform BI dashboard |
+| Microsoft Excel + VBA | Pivot tables + automated reports |
+| SQL | Data querying |
+| Git | Version control |
+
+---
+
+## 📁 Folder Structure
 
 ```
-Social-Campaign-BI-Dashboard/
+meta ad performance analysis - BI/
+│   .gitignore
+│   README.md
 │
-├── README.md
-├── BUSINESS_INSIGHTS.md
+├───BUSINESS INSIGHTS
+│       BRD_Meta_Ad_Performance.pdf
 │
-├── reports/
-│   └── meta2.pbix                          ← Power BI dashboard file
+├───data
+│   ├───processed
+│   │       ad_metrics_clustered.csv
+│   └───raw
+│           ads.csv
+│           campaigns.csv
 │
-├── excel/
-│   └── meta_ad_analysis (version 1).xlsb   ← Excel dashboard with VBA
+├───ms excel Dashboard
+│       DASHBOARD_EXCEL.pdf
+│       meta_ad_analysis (version 1).xlsb
+│       pivot_charts_! (1).png
+│       pivot_charts_! (2).png
+│       readiness_report.png
+│       summary.png
+│       VBA_coding_pivot.png
+│       VBA_Coding_summary_report.png
 │
-├── data/
-│   ├── raw/
-│   │   ├── ads.csv
-│   │   ├── ad_events.csv
-│   │   ├── campaigns.csv
-│   │   └── users.csv
-│   └── processed/
-│       ├── merged_ad_data.csv
-│       └── ad_metrics_clustered.csv
+├───notebooks
+│       ad_analysis.ipynb
+│       meta_analysis.py
 │
-├── dax_formulas/
-│   └── Meta_Ad_Performance_BI_Report.docx  ← All DAX measures documented
+├───PLOTS
+│       adtype_performance.png
+│       bivariate_analysis.png
+│       campaign_level_analysis.png
+│       campaign_performance.png
+│       click_rate_time_patterns.png
+│       cluster_comparison.png
+│       correlation_heatmap.png
+│       day_of_week_events.png
+│       demographic_analysis.png
+│       elbow_silhouette_kmeans.png
+│       event_type_distribution.png
+│       pca_2d_scatter.png
+│       platform_event_analysis.png
+│       target_audience_performance.png
+│       time_based_patterns.png
+│       univariate_analysis.png
+│       weekly_trend.png
 │
-├── assets/
-│   ├── images/
-│   │   ├── Facebook_Logo_2023.png
-│   │   ├── Instagram_icon.png
-│   │   └── Meta.webp
-│   │
-│   ├── screenshots/
-│   │   ├── facebook ad analysis.png
-│   │   ├── instagram ad analysis.png
-│   │   ├── campaign_level_analysis.png
-│   │   ├── demographic_analysis.png
-│   │   ├── weekly_trend.png
-│   │   ├── summary.png
-│   │   ├── bivariate_analysis.png
-│   │   ├── univariate_analysis.png
-│   │   ├── target_audience_performance.png
-│   │   ├── pivot_charts_! (1).png
-│   │   ├── pivot_charts_! (2).png
-│   │   ├── readiness_report.png
-│   │   ├── tooltip.png
-│   │   ├── VBA_coding_pivot.png
-│   │   └── VBA_Coding_summary_report.png
-│   │
-│   └── meta ad performance analysis.zip
-│
-└── outputs/
-    ├── pdf/
-    │   └── BRD_Meta_Ad_Performance.pdf     ← Business Requirements Document
-    └── exports/
+└───power bi Dashboard
+        facebook ad analysis.png
+        instagram ad analysis.png
+        Meta_Ad_Performance_BI_Report.docx
+        tooltip.png
 ```
 
 ---
 
-## Dataset
+## ✅ Project Status
 
-**Social Media Advertisement Performance**
-[View Dataset on Kaggle](https://www.kaggle.com/datasets/alperenmyung/social-media-advertisement-performance)
-
----
-
-## How to Open
-
-```
-1. Power BI Dashboard
-   Open reports/meta2.pbix in Power BI Desktop
-
-2. Excel Dashboard
-   Open excel/meta_ad_analysis (version 1).xlsb in Microsoft Excel
-
-3. Data Files
-   All raw data is available in data/raw/ folder
-
-4. DAX Documentation
-   Open dax_formulas/Meta_Ad_Performance_BI_Report.docx
-```
+| Deliverable | Status |
+|-------------|--------|
+| Data Cleaning | ✅ Complete |
+| EDA | ✅ Complete |
+| Audience Segmentation (KMeans) | ✅ Complete |
+| Power BI Dashboard | ✅ Complete |
+| Excel Dashboard + VBA | ✅ Complete |
+| Business Insights Report (BRD) | ✅ Complete |
+| SQL Queries | ✅ Complete |
+| GitHub Repository | ✅ Complete |
 
 ---
 
-## Business Insights
+## 🔗 Links
 
-> [View Full Business Insights](BUSINESS_INSIGHTS.md)
+| Resource | URL |
+|----------|-----|
+| 📊 Dataset | [Social Media Advertisement Performance — Kaggle](https://www.kaggle.com/datasets/alperenmyung/social-media-advertisement-performance) |
+| 💼 LinkedIn | [linkedin.com/in/divyanshi018572](https://www.linkedin.com/in/divyanshi018572) |
 
 ---
 
-## Connect
+## 👩 Author
 
-**Divyanshi Singh**
+**Divyanshi** · B.Tech Civil Engineering + Minor in Data Science · Madan Mohan Malaviya University of Technology · [LinkedIn](https://www.linkedin.com/in/divyanshi018572)
 
-- GitHub: [Divyanshi018572](https://github.com/Divyanshi018572)
-- LinkedIn: [divyanshi018572](https://www.linkedin.com/in/divyanshi018572)
+---
+
+> *"400K+ ad events. Every click tracked. This is what real Meta ad analytics looks like."*
+> — Divyanshi, building this from data.
